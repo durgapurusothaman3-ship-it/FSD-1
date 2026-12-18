@@ -28,6 +28,7 @@ When students take several courses, keeping track of lessons completed, lessons 
 
 **Backend:**
 - **Python:** Handles application logic and server-side operations.
+-** Java:** Can be used to implement backend services and application features.
 
 **Database:**
 - **MySQL:** Stores student accounts, course details, lesson information, enrollments, and progress records.
